@@ -10,7 +10,9 @@
     "types": ["vite/client", "node"],
     "paths": {
       "@/*": ["./src/*"],
-      "src/*": ["./src/*"]
+      "src/*": ["./src/*"],
+      "twenty-shared": ["../twenty-shared/dist/index.d.ts"],
+      "twenty-shared/*": ["../twenty-shared/dist/*"]
     }
   },
   "include": ["src/**/*.ts", "src/**/*.tsx", "vite.config.ts"]

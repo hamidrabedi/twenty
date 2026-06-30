@@ -6,20 +6,21 @@ import { BaseHead } from 'src/components/BaseHead';
 import { Footer } from 'src/components/Footer';
 import { Logo } from 'src/components/Logo';
 import { createI18nInstance } from 'src/utils/i18n.utils';
-import { type APP_LOCALES } from 'twenty-shared/translations';
+import { type AppLocale, isRtlLocale } from 'twenty-shared/translations';
 
 type BaseEmailProps = {
   children: JSX.Element | JSX.Element[] | string;
   width?: number;
-  locale: keyof typeof APP_LOCALES;
+  locale: AppLocale;
 };
 
 export const BaseEmail = ({ children, width, locale }: BaseEmailProps) => {
   const i18nInstance = createI18nInstance(locale);
+  const direction = isRtlLocale(locale) ? 'rtl' : 'ltr';
 
   return (
     <I18nProvider i18n={i18nInstance}>
-      <Html lang={locale}>
+      <Html dir={direction} lang={locale}>
         <BaseHead />
         <Container width={width || 290}>
           <Logo />
