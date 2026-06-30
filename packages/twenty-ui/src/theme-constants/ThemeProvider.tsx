@@ -1,5 +1,12 @@
 import { clsx } from 'clsx';
-import { createContext, useLayoutEffect, useRef, useState } from 'react';
+import {
+  type CSSProperties,
+  type ReactNode,
+  createContext,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from 'react';
 
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
@@ -44,21 +51,29 @@ type NumericOverrides = {
 export type ThemeType = DeepMerge<
   StringLeaves<typeof themeCssVariables>,
   NumericOverrides
->;
+> & {
+  direction: ThemeDirection;
+};
+
+export type ThemeDirection = 'ltr' | 'rtl';
 
 export type ThemeContextType = {
   theme: ThemeType;
   colorScheme: 'light' | 'dark';
+  direction: ThemeDirection;
 };
 
 export type ThemeOverrides = Record<string, string | number>;
 
-const computeThemeFromCss = (sourceElement?: HTMLElement): ThemeType => {
+const computeThemeFromCss = (
+  direction: ThemeDirection,
+  sourceElement?: HTMLElement,
+): ThemeType => {
   if (
     typeof document === 'undefined' ||
     typeof getComputedStyle !== 'function'
   ) {
-    return themeCssVariables as unknown as ThemeType;
+    return { ...themeCssVariables, direction } as unknown as ThemeType;
   }
 
   const computedStyle = getComputedStyle(
@@ -86,9 +101,10 @@ const computeThemeFromCss = (sourceElement?: HTMLElement): ThemeType => {
     return result;
   };
 
-  return resolve(
-    themeCssVariables as unknown as Record<string, unknown>,
-  ) as unknown as ThemeType;
+  return {
+    ...resolve(themeCssVariables as unknown as Record<string, unknown>),
+    direction,
+  } as unknown as ThemeType;
 };
 
 const applyColorSchemeClass = (colorScheme: 'light' | 'dark') => {
@@ -100,19 +116,22 @@ const applyColorSchemeClass = (colorScheme: 'light' | 'dark') => {
 };
 
 export const ThemeContext = createContext<ThemeContextType>({
-  theme: themeCssVariables as unknown as ThemeType,
+  theme: { ...themeCssVariables, direction: 'ltr' } as unknown as ThemeType,
   colorScheme: 'light',
+  direction: 'ltr',
 });
 
 export const ThemeProvider = ({
   children,
   colorScheme,
+  direction = 'ltr',
   applyToRoot = true,
   overrides,
   className,
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
   colorScheme: 'light' | 'dark';
+  direction?: ThemeDirection;
   applyToRoot?: boolean;
   overrides?: ThemeOverrides;
   className?: string;
@@ -125,7 +144,7 @@ export const ThemeProvider = ({
     if (applyToRoot) {
       applyColorSchemeClass(colorScheme);
     }
-    return computeThemeFromCss();
+    return computeThemeFromCss(direction);
   });
   const [scopeContainer, setScopeContainer] = useState<HTMLElement | null>(
     null,
@@ -140,13 +159,14 @@ export const ThemeProvider = ({
 
     setTheme(
       computeThemeFromCss(
+        direction,
         isScoped ? (wrapperRef.current ?? undefined) : undefined,
       ),
     );
     setScopeContainer(isScoped ? wrapperRef.current : null);
-  }, [colorScheme, applyToRoot, isScoped, overridesKey]);
+  }, [colorScheme, direction, applyToRoot, isScoped, overridesKey]);
 
-  const contextValue = { theme, colorScheme };
+  const contextValue = { theme, colorScheme, direction };
 
   if (!isScoped) {
     return (
@@ -156,7 +176,7 @@ export const ThemeProvider = ({
     );
   }
 
-  const overridesStyle = (overrides ?? {}) as React.CSSProperties;
+  const overridesStyle = (overrides ?? {}) as CSSProperties;
 
   return (
     <ThemeContext.Provider value={contextValue}>

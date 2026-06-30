@@ -2,6 +2,7 @@ import { fromNavigator, fromStorage, fromUrl } from '@lingui/detect-locale';
 import { APP_LOCALES } from 'twenty-shared/translations';
 import { isDefined, isValidLocale, normalizeLocale } from 'twenty-shared/utils';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
+import { setDocumentDirection } from '~/utils/i18n/setDocumentDirection';
 
 export const initialI18nActivate = () => {
   const urlLocale = fromUrl('locale');
@@ -40,5 +41,6 @@ export const initialI18nActivate = () => {
     locale = normalizedNavigatorLocale;
   }
 
-  dynamicActivate(locale);
+  setDocumentDirection(locale);
+  void dynamicActivate(locale);
 };

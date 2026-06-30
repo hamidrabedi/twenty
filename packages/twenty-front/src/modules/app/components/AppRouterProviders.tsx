@@ -33,66 +33,73 @@ import { UserThemeProviderEffect } from '@/ui/theme/components/UserThemeProvider
 import { PageFavicon } from '@/ui/utilities/page-favicon/components/PageFavicon';
 import { PageTitle } from '@/ui/utilities/page-title/components/PageTitle';
 import { WorkspaceProviderEffect } from '@/workspace/components/WorkspaceProviderEffect';
+import { useLingui } from '@lingui/react/macro';
+import { DirectionProvider } from '@radix-ui/react-direction';
 import { StrictMode } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
+import { getTextDirectionFromLocale } from '@/localization/utils/isRtl';
 import { getPageTitleFromPath } from '~/utils/title-utils';
 
 export const AppRouterProviders = () => {
   const { pathname } = useLocation();
   const pageTitle = getPageTitleFromPath(pathname);
+  const { i18n } = useLingui();
+  const direction = getTextDirectionFromLocale(i18n.locale);
 
   return (
-    <ApolloProvider>
-      <BaseThemeProvider>
-        <ClientConfigProviderEffect />
-        <UserMetadataProviderInitialEffect />
-        <MinimalMetadataLoadEffect />
-        <IsMinimalMetadataReadyEffect />
-        <WorkspaceProviderEffect />
-        <ClientConfigProvider>
-          <CaptchaProvider>
-            <MinimalMetadataGater>
-              <AuthProvider>
-                <ApolloCoreProvider>
-                  <ApolloAdminProvider>
-                    <SSEProvider>
-                      <PreComputedChipGeneratorsProvider>
-                        <UserThemeProviderEffect />
-                        <SnackBarProvider>
-                          <ErrorMessageEffect />
-                          <AgentChatProvider>
-                            <DialogComponentInstanceContext.Provider
-                              value={{ instanceId: 'dialog-manager' }}
-                            >
-                              <DialogManager>
-                                <StrictMode>
-                                  <PromiseRejectionEffect />
-                                  <EndTrialAfterPaymentMethodGater />
-                                  <GotoHotkeysEffectsProvider />
-                                  <PageTitle title={pageTitle} />
-                                  <PageFavicon />
-                                  <Outlet />
-                                  <GlobalFilePreviewModal />
-                                  <CommandMenuConfirmationModalManager />
-                                  <CommandRunner />
-                                </StrictMode>
-                              </DialogManager>
-                            </DialogComponentInstanceContext.Provider>
-                          </AgentChatProvider>
-                        </SnackBarProvider>
-                        <MainContextStoreProvider />
-                        <SupportChatEffect />
-                        <PageChangeEffect />
-                        <SignOutOnOtherTabSignOutEffect />
-                      </PreComputedChipGeneratorsProvider>
-                    </SSEProvider>
-                  </ApolloAdminProvider>
-                </ApolloCoreProvider>
-              </AuthProvider>
-            </MinimalMetadataGater>
-          </CaptchaProvider>
-        </ClientConfigProvider>
-      </BaseThemeProvider>
-    </ApolloProvider>
+    <DirectionProvider dir={direction}>
+      <ApolloProvider>
+        <BaseThemeProvider>
+          <ClientConfigProviderEffect />
+          <UserMetadataProviderInitialEffect />
+          <MinimalMetadataLoadEffect />
+          <IsMinimalMetadataReadyEffect />
+          <WorkspaceProviderEffect />
+          <ClientConfigProvider>
+            <CaptchaProvider>
+              <MinimalMetadataGater>
+                <AuthProvider>
+                  <ApolloCoreProvider>
+                    <ApolloAdminProvider>
+                      <SSEProvider>
+                        <PreComputedChipGeneratorsProvider>
+                          <UserThemeProviderEffect />
+                          <SnackBarProvider>
+                            <ErrorMessageEffect />
+                            <AgentChatProvider>
+                              <DialogComponentInstanceContext.Provider
+                                value={{ instanceId: 'dialog-manager' }}
+                              >
+                                <DialogManager>
+                                  <StrictMode>
+                                    <PromiseRejectionEffect />
+                                    <EndTrialAfterPaymentMethodGater />
+                                    <GotoHotkeysEffectsProvider />
+                                    <PageTitle title={pageTitle} />
+                                    <PageFavicon />
+                                    <Outlet />
+                                    <GlobalFilePreviewModal />
+                                    <CommandMenuConfirmationModalManager />
+                                    <CommandRunner />
+                                  </StrictMode>
+                                </DialogManager>
+                              </DialogComponentInstanceContext.Provider>
+                            </AgentChatProvider>
+                          </SnackBarProvider>
+                          <MainContextStoreProvider />
+                          <SupportChatEffect />
+                          <PageChangeEffect />
+                          <SignOutOnOtherTabSignOutEffect />
+                        </PreComputedChipGeneratorsProvider>
+                      </SSEProvider>
+                    </ApolloAdminProvider>
+                  </ApolloCoreProvider>
+                </AuthProvider>
+              </MinimalMetadataGater>
+            </CaptchaProvider>
+          </ClientConfigProvider>
+        </BaseThemeProvider>
+      </ApolloProvider>
+    </DirectionProvider>
   );
 };

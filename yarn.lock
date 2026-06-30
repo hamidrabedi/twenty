@@ -52841,6 +52841,7 @@ __metadata:
     "@nivo/pie": "npm:^0.99.0"
     "@nivo/radial-bar": "npm:^0.99.0"
     "@playwright/test": "npm:^1.60.0"
+    "@radix-ui/react-direction": "npm:1.1.2"
     "@react-email/components": "npm:^0.5.3"
     "@react-pdf/renderer": "npm:^4.1.6"
     "@scalar/api-reference-react": "npm:^0.9.42"
