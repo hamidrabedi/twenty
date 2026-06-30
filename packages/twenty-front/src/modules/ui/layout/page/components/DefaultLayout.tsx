@@ -54,6 +54,10 @@ const StyledPageContainer = styled.div`
   min-height: 0;
   min-width: 0;
 
+  html[dir='rtl'] & {
+    flex-direction: row-reverse;
+  }
+
   @media print {
     display: block;
     min-height: auto;

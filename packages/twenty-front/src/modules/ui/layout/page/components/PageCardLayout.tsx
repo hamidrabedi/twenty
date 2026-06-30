@@ -28,16 +28,16 @@ const StyledMainCardWrapper = styled.div`
   box-sizing: border-box;
   display: flex;
   flex: 1 1 0;
-  margin-left: -3px;
+  margin-inline-start: -3px;
   min-width: 0;
-  padding-left: 4px;
+  padding-inline-start: 4px;
   width: 0;
 
   @media print {
     display: block;
-    margin-left: 0;
+    margin-inline-start: 0;
     min-width: auto;
-    padding-left: 0;
+    padding-inline-start: 0;
     width: auto;
   }
 `;
@@ -45,7 +45,8 @@ const StyledMainCardWrapper = styled.div`
 // oxlint-disable-next-line twenty/no-hardcoded-colors
 const StyledCard = styled.div`
   background: ${themeCssVariables.background.primary};
-  border-radius: 16px 0 0 0;
+  border-radius: 0;
+  border-start-start-radius: 16px;
   box-shadow:
     -4px 0 4px 0 rgba(0, 0, 0, 0.006),
     0 0 0 1px ${themeCssVariables.border.color.medium};

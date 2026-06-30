@@ -9,8 +9,8 @@ export type NavigationDrawerItemBreadcrumbProps = {
 const StyledNavigationDrawerItemBreadcrumbContainer = styled.div`
   height: 28px;
 
-  margin-left: 7.5px;
-  margin-right: ${themeCssVariables.spacing[2]};
+  margin-inline-start: 7.5px;
+  margin-inline-end: ${themeCssVariables.spacing[2]};
   width: 9px;
 
   @media (max-width: ${MOBILE_VIEWPORT}px) {
@@ -53,9 +53,9 @@ const StyledRoundedProtrusion = styled.div<{ darker: boolean }>`
       darker
         ? themeCssVariables.font.color.tertiary
         : themeCssVariables.border.color.strong};
-  border-bottom-left-radius: 4px;
+  border-end-start-radius: 4px;
 
-  border-right: none;
+  border-inline-end: none;
 
   border-top: none;
 

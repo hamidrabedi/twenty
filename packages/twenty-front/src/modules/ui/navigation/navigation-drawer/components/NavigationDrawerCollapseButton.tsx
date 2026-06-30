@@ -9,7 +9,8 @@ import {
   IconLayoutSidebarRightCollapse,
 } from 'twenty-ui/icon';
 import { LightIconButton } from 'twenty-ui/input';
-import { themeCssVariables } from 'twenty-ui/theme-constants';
+import { ThemeContext, themeCssVariables } from 'twenty-ui/theme-constants';
+import { useContext } from 'react';
 
 const StyledCollapseButton = styled.div`
   align-items: center;
@@ -30,6 +31,7 @@ export const NavigationDrawerCollapseButton = ({
   className,
   direction = 'left',
 }: NavigationDrawerCollapseButtonProps) => {
+  const { direction: textDirection } = useContext(ThemeContext);
   const [isNavigationDrawerExpanded, setIsNavigationDrawerExpanded] =
     useAtomState(isNavigationDrawerExpandedState);
   const setNavigationDrawerActiveTab = useSetAtomState(
@@ -43,11 +45,18 @@ export const NavigationDrawerCollapseButton = ({
     setIsNavigationDrawerExpanded((previousIsExpanded) => !previousIsExpanded);
   };
 
+  const iconDirection =
+    textDirection === 'rtl'
+      ? direction === 'left'
+        ? 'right'
+        : 'left'
+      : direction;
+
   return (
     <StyledCollapseButton className={className} onClick={handleClick}>
       <LightIconButton
         Icon={
-          direction === 'left'
+          iconDirection === 'left'
             ? IconLayoutSidebarLeftCollapse
             : IconLayoutSidebarRightCollapse
         }
