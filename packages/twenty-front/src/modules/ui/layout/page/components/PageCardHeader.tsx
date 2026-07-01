@@ -30,6 +30,8 @@ const StyledHeader = styled.div<{ centerTitle?: boolean }>`
   box-sizing: border-box;
   column-gap: ${themeCssVariables.spacing[2]};
   display: grid;
+  grid-template-areas: ${({ centerTitle }) =>
+    centerTitle ? '"left center right"' : '"left right"'};
   grid-template-columns: ${({ centerTitle }) =>
     centerTitle ? 'minmax(0, 1fr) auto minmax(0, 1fr)' : 'minmax(0, 1fr) auto'};
   min-height: ${SIDE_PANEL_TOP_BAR_HEIGHT}px;
@@ -41,7 +43,7 @@ const StyledLeft = styled.div`
   align-items: center;
   display: flex;
   gap: ${themeCssVariables.spacing[2]};
-  grid-column: 1;
+  grid-area: left;
   min-width: 0;
   overflow: hidden;
   width: 100%;
@@ -59,18 +61,18 @@ const StyledTitle = styled.div<{ titleColor?: string }>`
 `;
 
 const StyledCenteredTitle = styled(StyledTitle)`
-  grid-column: 2;
+  grid-area: center;
   justify-content: center;
   justify-self: center;
   max-width: 100%;
   overflow: hidden;
 `;
 
-const StyledRight = styled.div<{ centerTitle?: boolean }>`
+const StyledRight = styled.div`
   align-items: center;
   display: flex;
   gap: ${themeCssVariables.spacing[2]};
-  grid-column: ${({ centerTitle }) => (centerTitle ? 3 : 2)};
+  grid-area: right;
   justify-content: flex-end;
   justify-self: end;
   min-width: 0;
@@ -120,10 +122,7 @@ export const PageCardHeader = ({
           {titleContent}
         </StyledCenteredTitle>
       )}
-      <StyledRight
-        centerTitle={shouldCenterTitle}
-        data-click-outside-id={PAGE_ACTION_CONTAINER_CLICK_OUTSIDE_ID}
-      >
+      <StyledRight data-click-outside-id={PAGE_ACTION_CONTAINER_CLICK_OUTSIDE_ID}>
         {actionButton}
       </StyledRight>
     </StyledHeader>
