@@ -122,7 +122,9 @@ export const PageCardHeader = ({
           {titleContent}
         </StyledCenteredTitle>
       )}
-      <StyledRight data-click-outside-id={PAGE_ACTION_CONTAINER_CLICK_OUTSIDE_ID}>
+      <StyledRight
+        data-click-outside-id={PAGE_ACTION_CONTAINER_CLICK_OUTSIDE_ID}
+      >
         {actionButton}
       </StyledRight>
     </StyledHeader>
