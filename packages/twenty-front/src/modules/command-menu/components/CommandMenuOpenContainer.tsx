@@ -1,6 +1,6 @@
 import { COMMAND_MENU_CLICK_OUTSIDE_ID } from '@/command-menu/constants/CommandMenuClickOutsideId';
 import { RECORD_CHIP_CLICK_OUTSIDE_ID } from '@/object-record/record-table/constants/RecordChipClickOutsideId';
-import { SIDE_PANEL_ANIMATION_VARIANTS } from '@/side-panel/constants/SidePanelAnimationVariants';
+import { getSidePanelAnimationVariants } from '@/side-panel/constants/SidePanelAnimationVariants';
 import { SIDE_PANEL_FOCUS_ID } from '@/side-panel/constants/SidePanelFocusId';
 import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 import { isSidePanelAnimatingState } from '@/side-panel/states/isSidePanelAnimatingState';
@@ -26,7 +26,7 @@ import { ThemeContext, themeCssVariables } from 'twenty-ui/theme-constants';
 import { useIsMobile } from 'twenty-ui/utilities';
 const StyledCommandMenuBase = styled.div`
   background: ${themeCssVariables.background.primary};
-  border-left: 1px solid ${themeCssVariables.border.color.medium};
+  border-inline-start: 1px solid ${themeCssVariables.border.color.medium};
   box-shadow: ${themeCssVariables.boxShadow.strong};
   display: flex;
   flex-direction: column;
@@ -35,7 +35,7 @@ const StyledCommandMenuBase = styled.div`
   overflow: hidden;
   padding: 0;
   position: fixed;
-  right: 0%;
+  inset-inline-end: 0%;
   top: 0%;
   z-index: ${RootStackingContextZIndices.SidePanel};
 `;
@@ -95,7 +95,7 @@ export const CommandMenuOpenContainer = ({
       animate={targetVariantForAnimation}
       initial="closed"
       exit="closed"
-      variants={SIDE_PANEL_ANIMATION_VARIANTS}
+      variants={getSidePanelAnimationVariants(theme.direction)}
       transition={{
         duration: theme.animation.duration.normal,
       }}

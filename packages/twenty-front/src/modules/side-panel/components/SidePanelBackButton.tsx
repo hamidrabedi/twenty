@@ -8,10 +8,10 @@ import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
 import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
 import { styled } from '@linaria/react';
 import { t } from '@lingui/core/macro';
-import { IconChevronLeft } from 'twenty-ui/icon';
+import { IconChevronLeft, IconChevronRight } from 'twenty-ui/icon';
 import { IconButton } from 'twenty-ui/input';
 import { MenuItem } from 'twenty-ui/navigation';
-import { themeCssVariables } from 'twenty-ui/theme-constants';
+import { useTheme, themeCssVariables } from 'twenty-ui/theme-constants';
 
 const StyledNavigationIcon = styled.div`
   align-items: center;
@@ -22,6 +22,7 @@ const StyledNavigationIcon = styled.div`
 `;
 
 export const SidePanelBackButton = () => {
+  const theme = useTheme();
   const { goBackFromSidePanel } = useSidePanelHistory();
 
   const { contextChips } = useSidePanelContextChips();
@@ -45,13 +46,15 @@ export const SidePanelBackButton = () => {
         SIDE_PANEL_NAVIGATION_HISTORY_DROPDOWN_ID,
     });
   };
+  const BackIcon =
+    theme.direction === 'rtl' ? IconChevronRight : IconChevronLeft;
 
   return (
     <Dropdown
       clickableComponent={
         <StyledNavigationIcon onContextMenu={handleBackButtonContextMenu}>
           <IconButton
-            Icon={IconChevronLeft}
+            Icon={BackIcon}
             size="small"
             variant="tertiary"
             onClick={goBackFromSidePanel}

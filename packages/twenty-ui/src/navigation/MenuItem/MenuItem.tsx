@@ -156,6 +156,9 @@ export const MenuItem = ({
             <IconChevronRight
               size={theme.icon.size.sm}
               color={theme.font.color.light}
+              style={{
+                transform: theme.direction === 'rtl' ? 'scaleX(-1)' : 'none',
+              }}
             />
           </div>
         )}

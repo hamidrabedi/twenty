@@ -1,7 +1,7 @@
 import { styled } from '@linaria/react';
-import { IconChevronLeft } from 'twenty-ui/icon';
+import { IconChevronLeft, IconChevronRight } from 'twenty-ui/icon';
 import { IconButton } from 'twenty-ui/input';
-import { themeCssVariables } from 'twenty-ui/theme-constants';
+import { useTheme, themeCssVariables } from 'twenty-ui/theme-constants';
 
 const StyledContainer = styled.div`
   align-items: center;
@@ -27,11 +27,15 @@ export const SidePanelSubPageNavigationHeader = ({
   onBackClick,
   title,
 }: SidePanelSubPageNavigationHeaderProps) => {
+  const theme = useTheme();
+  const BackIcon =
+    theme.direction === 'rtl' ? IconChevronRight : IconChevronLeft;
+
   return (
     <StyledContainer>
       <IconButton
         onClick={onBackClick}
-        Icon={IconChevronLeft}
+        Icon={BackIcon}
         variant="tertiary"
         size="small"
         ariaLabel="Go back"

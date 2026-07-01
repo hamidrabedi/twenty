@@ -35,6 +35,9 @@ export const MenuItemNavigate = ({
       <IconChevronRight
         size={theme.icon.size.sm}
         color={theme.font.color.tertiary}
+        style={{
+          transform: theme.direction === 'rtl' ? 'scaleX(-1)' : 'none',
+        }}
       />
     </StyledMenuItemBase>
   );

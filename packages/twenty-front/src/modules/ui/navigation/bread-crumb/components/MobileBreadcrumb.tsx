@@ -4,7 +4,7 @@ import { styled } from '@linaria/react';
 import { isNonEmptyString } from '@sniptt/guards';
 import { type ReactNode, useContext } from 'react';
 import { Link } from 'react-router-dom';
-import { IconChevronLeft } from 'twenty-ui/icon';
+import { IconChevronLeft, IconChevronRight } from 'twenty-ui/icon';
 import { ThemeContext, themeCssVariables } from 'twenty-ui/theme-constants';
 
 export type MobileBreadcrumbProps = {
@@ -58,12 +58,14 @@ export const MobileBreadcrumb = ({
   const text = isNonEmptyString(previousLink.children)
     ? previousLink.children
     : '';
+  const BackIcon =
+    theme.direction === 'rtl' ? IconChevronRight : IconChevronLeft;
 
   return (
     <StyledWrapper className={className}>
       {previousLink?.href ? (
         <>
-          <IconChevronLeft size={theme.icon.size.md} />
+          <BackIcon size={theme.icon.size.md} />
           <StyledLinkContainer>
             <Link title={text} to={previousLink.href}>
               {t`Back to ${text}`}

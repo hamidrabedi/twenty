@@ -1,6 +1,11 @@
-import { themeCssVariables } from 'twenty-ui/theme-constants';
+import {
+  type ThemeType,
+  themeCssVariables,
+} from 'twenty-ui/theme-constants';
 
-export const SIDE_PANEL_ANIMATION_VARIANTS = {
+export const getSidePanelAnimationVariants = (
+  direction: ThemeType['direction'],
+) => ({
   fullScreen: {
     x: '0%',
     width: '100%',
@@ -16,10 +21,13 @@ export const SIDE_PANEL_ANIMATION_VARIANTS = {
     top: '0',
   },
   closed: {
-    x: '100%',
+    x: direction === 'rtl' ? '-100%' : '100%',
     width: themeCssVariables.sidePanelWidth,
     height: '100%',
     bottom: '0',
     top: 'auto',
   },
-};
+});
+
+export const SIDE_PANEL_ANIMATION_VARIANTS =
+  getSidePanelAnimationVariants('ltr');
