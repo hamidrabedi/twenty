@@ -112,11 +112,11 @@ const StyledItem = styled.button<StyledItemProps>`
     indentationLevel === 2 ? '2px' : '0'};
   min-width: 0;
   padding-bottom: ${themeCssVariables.spacing[1]};
-  padding-inline-start: ${themeCssVariables.spacing[1]};
   padding-inline-end: ${({ hasRightOptions }) =>
     hasRightOptions
       ? themeCssVariables.spacing['0.5']
       : themeCssVariables.spacing[1]};
+  padding-inline-start: ${themeCssVariables.spacing[1]};
   padding-top: ${themeCssVariables.spacing[1]};
   pointer-events: ${({ isSoon }) => (isSoon ? 'none' : 'auto')};
   text-decoration: none;

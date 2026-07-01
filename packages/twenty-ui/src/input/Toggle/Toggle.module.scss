@@ -36,7 +36,7 @@
 .thumb {
   position: absolute;
   top: 50%;
-  left: 0;
+  inset-inline-start: 0;
   display: block;
   border-radius: 50%;
   background-color: var(--t-background-primary);

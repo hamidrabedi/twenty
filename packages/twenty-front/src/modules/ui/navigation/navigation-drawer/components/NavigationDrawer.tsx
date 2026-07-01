@@ -59,10 +59,10 @@ const StyledContainer = styled.div<{
   flex-direction: column;
   gap: ${themeCssVariables.spacing[3]};
   height: 100%;
-  padding-block-start: ${themeCssVariables.spacing[2]};
   padding-block-end: ${themeCssVariables.spacing[4]};
-  padding-inline-start: ${themeCssVariables.spacing[2]};
+  padding-block-start: ${themeCssVariables.spacing[2]};
   padding-inline-end: 0;
+  padding-inline-start: ${themeCssVariables.spacing[2]};
   width: ${({ isExpanded }) =>
     isExpanded ? `var(${NAVIGATION_DRAWER_WIDTH_VAR})` : '100%'};
   @media (max-width: ${MOBILE_VIEWPORT}px) {

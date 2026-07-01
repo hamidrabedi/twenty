@@ -30,9 +30,9 @@ const StyledTopBarContainer = styled.div<{ isMobile: boolean }>`
   justify-content: space-between;
   min-height: ${PAGE_BAR_MIN_HEIGHT}px;
   padding-bottom: ${themeCssVariables.spacing[3]};
+  padding-inline-end: ${themeCssVariables.spacing[3]};
   padding-inline-start: ${({ isMobile }) =>
     isMobile ? themeCssVariables.spacing[3] : themeCssVariables.spacing[4]};
-  padding-inline-end: ${themeCssVariables.spacing[3]};
   padding-top: ${themeCssVariables.spacing[3]};
 `;
 

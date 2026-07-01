@@ -35,7 +35,7 @@ $base-transition-timing: 300ms;
   clip-path: inset(0 0 0 var(--t-spacing-6));
   overflow: hidden;
   position: absolute;
-  right: 0;
+  inset-inline-end: 0;
   transition: clip-path $base-transition-timing ease;
 
   &[data-loading] {

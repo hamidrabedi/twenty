@@ -14,16 +14,16 @@ const StyledFullScreenOverlay = styled.div`
   display: flex;
   flex-direction: column;
   height: 100vh;
-  left: 0;
+  inset-inline-start: 0;
   position: fixed;
-  right: 0;
+  inset-inline-end: 0;
   top: 0;
   width: 100%;
   z-index: ${RootStackingContextZIndices.RootModal};
 `;
 
 const StyledFullScreenHeaderContainer = styled.div`
-  padding-left: ${themeCssVariables.spacing[3]};
+  padding-inline-start: ${themeCssVariables.spacing[3]};
 `;
 
 const StyledFullScreenContent = styled.div`

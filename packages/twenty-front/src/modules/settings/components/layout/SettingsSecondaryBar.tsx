@@ -18,9 +18,9 @@ const StyledSecondaryBar = styled.div`
     bottom: 0;
     content: '';
     height: 1px;
-    left: 0;
+    inset-inline-start: 0;
     position: absolute;
-    right: 0;
+    inset-inline-end: 0;
   }
 `;
 

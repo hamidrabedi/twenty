@@ -5,7 +5,7 @@ import { themeCssVariables } from 'twenty-ui/theme-constants';
 
 const StyledPillContainer = styled.span`
   position: absolute;
-  right: calc(-1 * ${themeCssVariables.spacing[5]});
+  inset-inline-end: calc(-1 * ${themeCssVariables.spacing[5]});
   top: calc(-1 * ${themeCssVariables.spacing[2]});
 
   > span {

@@ -17,7 +17,7 @@ import { type AgentChatThread } from '~/generated-metadata/graphql';
 
 const StyledThreadItem = styled.div`
   align-items: center;
-  border-left: 3px solid transparent;
+  border-inline-start: 3px solid transparent;
   border-radius: ${themeCssVariables.border.radius.sm};
   cursor: pointer;
   display: flex;
@@ -25,7 +25,7 @@ const StyledThreadItem = styled.div`
   margin-bottom: ${themeCssVariables.spacing[1]};
   padding: ${themeCssVariables.spacing[1]} 1px;
   position: relative;
-  right: 3px;
+  inset-inline-end: 3px;
   transition: all 0.2s ease;
   width: calc(100% + 1px);
 

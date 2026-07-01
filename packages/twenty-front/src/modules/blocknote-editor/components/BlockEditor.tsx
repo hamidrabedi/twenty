@@ -68,7 +68,7 @@ const StyledEditor = styled.div`
     box-shadow:
       0px 2px 4px rgba(0, 0, 0, 0.04),
       2px 4px 16px rgba(0, 0, 0, 0.12);
-    left: 26px;
+    inset-inline-start: 26px;
     min-height: 96px;
     min-width: 160px;
     padding: 4px;
@@ -130,7 +130,7 @@ const StyledEditor = styled.div`
     margin-bottom: 5px;
   }
   & .bn-color-picker-dropdown {
-    margin-left: 8px;
+    margin-inline-start: 8px;
   }
 
   & .bn-inline-content a {

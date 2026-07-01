@@ -28,7 +28,7 @@ const StyledContainer = styled.div`
 
 const StyledSwitchModeButtonContainer = styled.div`
   position: fixed;
-  right: ${themeCssVariables.spacing[1]};
+  inset-inline-end: ${themeCssVariables.spacing[1]};
   top: ${themeCssVariables.spacing[1]};
 `;
 

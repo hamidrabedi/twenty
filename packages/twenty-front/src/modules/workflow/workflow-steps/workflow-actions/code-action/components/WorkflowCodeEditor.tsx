@@ -20,7 +20,7 @@ const StyledCodeEditorContainer = styled.div`
 
 const StyledFullScreenButtonContainer = styled.div`
   position: absolute;
-  right: ${themeCssVariables.spacing[2]};
+  inset-inline-end: ${themeCssVariables.spacing[2]};
   top: ${themeCssVariables.spacing[2]};
   z-index: 1;
 `;

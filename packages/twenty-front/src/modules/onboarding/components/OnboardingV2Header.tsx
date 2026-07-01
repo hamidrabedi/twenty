@@ -25,7 +25,7 @@ const StyledSide = styled.div`
 
 const StyledLeftSide = styled(StyledSide)`
   justify-content: flex-end;
-  padding-right: ${themeCssVariables.spacing[1]};
+  padding-inline-end: ${themeCssVariables.spacing[1]};
 `;
 
 const StyledCenter = styled.div`
@@ -59,7 +59,7 @@ const StyledCreditsTag = styled.div`
   background-color: ${themeCssVariables.background.tertiary};
   border-bottom: 1px solid ${themeCssVariables.border.color.light};
   border-bottom-left-radius: ${themeCssVariables.border.radius.pill};
-  border-left: 1px solid ${themeCssVariables.border.color.light};
+  border-inline-start: 1px solid ${themeCssVariables.border.color.light};
   border-top: 1px solid ${themeCssVariables.border.color.light};
   border-top-left-radius: ${themeCssVariables.border.radius.pill};
   box-sizing: border-box;

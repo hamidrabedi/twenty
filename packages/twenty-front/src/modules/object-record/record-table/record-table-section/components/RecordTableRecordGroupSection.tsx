@@ -50,10 +50,10 @@ const StyledTrContainer = styled.div`
 `;
 
 const StyledChevronContainer = styled.div`
-  border-right: none;
+  border-inline-end: none;
   color: ${themeCssVariables.font.color.secondary};
   display: flex;
-  left: ${RECORD_TABLE_COLUMN_DRAG_AND_DROP_WIDTH}px;
+  inset-inline-start: ${RECORD_TABLE_COLUMN_DRAG_AND_DROP_WIDTH}px;
   min-width: ${RECORD_TABLE_COLUMN_CHECKBOX_WIDTH}px;
   position: sticky;
   text-align: center;
@@ -73,7 +73,7 @@ const StyledAnimatedLightIconButtonContainer = styled.div`
 
 const StyledRecordGroupSection = styled.div<{ width: number }>`
   align-items: center;
-  border-right: none;
+  border-inline-end: none;
   display: flex;
   flex-direction: row;
   gap: ${themeCssVariables.spacing[1]};
@@ -104,7 +104,7 @@ const StyledRecordTableDragAndDropPlaceholderCell = styled.div`
   border-bottom: 1px solid ${themeCssVariables.background.primary};
   height: ${RECORD_TABLE_ROW_HEIGHT}px;
 
-  left: 0;
+  inset-inline-start: 0;
 
   min-width: ${RECORD_TABLE_COLUMN_DRAG_AND_DROP_WIDTH}px;
 

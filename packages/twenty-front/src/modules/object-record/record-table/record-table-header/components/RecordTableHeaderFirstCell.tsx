@@ -28,7 +28,7 @@ import { isDefined } from 'twenty-shared/utils';
 
 const StyledPlusButtonWrapper = styled.div`
   position: absolute;
-  right: 0;
+  inset-inline-end: 0;
   top: 0;
   z-index: ${TABLE_Z_INDEX.headerColumns.headerColumnsSticky};
 `;

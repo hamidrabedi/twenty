@@ -80,7 +80,7 @@ const StyledOperationOverlay = styled.div`
   height: 14px;
   justify-content: center;
   position: absolute;
-  right: -6px;
+  inset-inline-end: -6px;
   width: 12px;
 `;
 

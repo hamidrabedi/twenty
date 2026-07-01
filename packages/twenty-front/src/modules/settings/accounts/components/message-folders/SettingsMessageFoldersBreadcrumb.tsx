@@ -43,7 +43,7 @@ const StyledBreadcrumbConnector = styled.div<{ depth: number }>`
 const StyledVerticalLineTop = styled.div`
   background: ${themeCssVariables.border.color.strong};
   height: 12px;
-  left: 0;
+  inset-inline-start: 0;
   position: absolute;
   top: 0;
   width: 1px;
@@ -52,9 +52,9 @@ const StyledVerticalLineTop = styled.div`
 const StyledRoundedCorner = styled.div`
   border-bottom: 1px solid ${themeCssVariables.border.color.strong};
   border-bottom-left-radius: 4px;
-  border-left: 1px solid ${themeCssVariables.border.color.strong};
+  border-inline-start: 1px solid ${themeCssVariables.border.color.strong};
   height: 8px;
-  left: 0;
+  inset-inline-start: 0;
   position: absolute;
   top: 6px;
   width: 8px;
@@ -63,7 +63,7 @@ const StyledRoundedCorner = styled.div`
 const StyledVerticalLineBottom = styled.div`
   background: ${themeCssVariables.border.color.strong};
   height: 16px;
-  left: 0;
+  inset-inline-start: 0;
   position: absolute;
   top: 12px;
   width: 1px;

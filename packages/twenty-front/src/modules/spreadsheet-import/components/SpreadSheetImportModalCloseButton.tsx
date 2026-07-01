@@ -10,7 +10,7 @@ const StyledCloseButtonContainer = styled.div`
   height: 60px;
   justify-content: center;
   position: absolute;
-  right: 0;
+  inset-inline-end: 0;
   top: 0;
 `;
 

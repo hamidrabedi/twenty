@@ -72,10 +72,10 @@ const StyledContainer = styled.div`
 
 const StyledProgressBarContainer = styled.div`
   bottom: 0;
-  left: 0;
+  inset-inline-start: 0;
   pointer-events: none;
   position: absolute;
-  right: 0;
+  inset-inline-end: 0;
   top: 0;
 
   & > [role='progressbar'] {
@@ -105,14 +105,14 @@ const StyledIcon = styled.div`
 const StyledActions = styled.div`
   align-items: center;
   display: flex;
-  margin-left: auto;
+  margin-inline-start: auto;
 `;
 
 const StyledDescription = styled.div`
   color: ${themeCssVariables.font.color.tertiary};
   font-size: ${themeCssVariables.font.size.sm};
   overflow: hidden;
-  padding-left: ${themeCssVariables.spacing[6]};
+  padding-inline-start: ${themeCssVariables.spacing[6]};
   text-overflow: ellipsis;
   width: 200px;
 `;

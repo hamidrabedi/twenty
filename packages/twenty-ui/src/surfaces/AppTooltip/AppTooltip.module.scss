@@ -53,10 +53,10 @@
   }
 
   &[data-side='left'] {
-    right: -4px;
+    inset-inline-end: -4px;
   }
 
   &[data-side='right'] {
-    left: -4px;
+    inset-inline-start: -4px;
   }
 }

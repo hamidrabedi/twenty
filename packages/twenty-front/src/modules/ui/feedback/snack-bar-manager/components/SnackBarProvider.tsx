@@ -15,13 +15,13 @@ const StyledSnackBarContainer = styled.div`
   display: flex;
   flex-direction: column;
   position: fixed;
-  right: ${themeCssVariables.spacing[3]};
+  inset-inline-end: ${themeCssVariables.spacing[3]};
   z-index: ${RootStackingContextZIndices.SnackBar};
 
   @media (max-width: ${MOBILE_VIEWPORT}px) {
     bottom: auto;
-    left: 0;
-    right: 0;
+    inset-inline-start: 0;
+    inset-inline-end: 0;
     top: 0;
   }
 `;

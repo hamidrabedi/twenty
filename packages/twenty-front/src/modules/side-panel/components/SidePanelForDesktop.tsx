@@ -37,7 +37,7 @@ const StyledSidePanelWrapper = styled.div<{
 
 const StyledSidePanel = styled.aside`
   background: ${themeCssVariables.background.primary};
-  border-left: 1px solid ${themeCssVariables.border.color.medium};
+  border-inline-start: 1px solid ${themeCssVariables.border.color.medium};
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -49,7 +49,7 @@ const StyledSidePanel = styled.aside`
 
 const StyledModalContainer = styled.div`
   height: 100%;
-  left: 0;
+  inset-inline-start: 0;
   pointer-events: none;
   position: absolute;
   top: 0;

@@ -30,9 +30,9 @@ const StyledContainer = styled.div`
     bottom: 0;
     content: '';
     height: 1px;
-    left: 0;
+    inset-inline-start: 0;
     position: absolute;
-    right: 0;
+    inset-inline-end: 0;
   }
 `;
 
@@ -64,7 +64,7 @@ const StyledNodeDimension = styled(NodeDimension)`
 const StyledRightContainer = styled.div`
   align-items: center;
   display: flex;
-  margin-left: auto;
+  margin-inline-start: auto;
 `;
 
 export const TabList = ({

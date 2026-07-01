@@ -26,7 +26,7 @@ const StyledHeader = styled.button<{ hasBody: boolean }>`
   gap: ${themeCssVariables.spacing[2]};
   justify-content: space-between;
   padding: ${themeCssVariables.spacing[4]} ${themeCssVariables.spacing[3]};
-  text-align: left;
+  text-align: start;
   width: 100%;
 `;
 

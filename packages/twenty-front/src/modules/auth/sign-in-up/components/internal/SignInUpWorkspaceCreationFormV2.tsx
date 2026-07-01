@@ -80,7 +80,7 @@ const StyledAlternativeRow = styled.button`
   font-size: ${themeCssVariables.font.size.sm};
   gap: ${themeCssVariables.spacing[2]};
   padding: 0;
-  text-align: left;
+  text-align: start;
 `;
 
 const StyledAvailabilityDot = styled.div`

@@ -47,7 +47,7 @@ const StyledToolbar = styled.div`
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  left: 50%;
+  inset-inline-start:  50%;
   padding: ${themeCssVariables.spacing[3]};
   position: absolute;
   transform: translateX(-50%);
@@ -71,7 +71,7 @@ const StyledErrorToggleDescription = styled.span`
   color: ${themeCssVariables.font.color.secondary};
   font-size: ${themeCssVariables.font.size.md};
   font-weight: ${themeCssVariables.font.weight.regular};
-  margin-left: ${themeCssVariables.spacing[2]};
+  margin-inline-start: ${themeCssVariables.spacing[2]};
 `;
 
 const StyledScrollContainer = styled.div`

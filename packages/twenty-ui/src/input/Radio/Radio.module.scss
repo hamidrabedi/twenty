@@ -52,7 +52,7 @@
   border-radius: 50%;
   content: '';
   height: 6px;
-  left: 50%;
+  inset-inline-start:  50%;
   position: absolute;
   top: 50%;
   transform: translate(-50%, -50%);
@@ -77,11 +77,11 @@
 }
 
 .labelRight {
-  margin-left: var(--t-spacing-2);
+  margin-inline-start: var(--t-spacing-2);
 }
 
 .labelLeft {
-  margin-right: var(--t-spacing-2);
+  margin-inline-end: var(--t-spacing-2);
 }
 
 .label[data-disabled] {

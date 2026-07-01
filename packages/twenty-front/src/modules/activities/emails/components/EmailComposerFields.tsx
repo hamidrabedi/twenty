@@ -31,7 +31,7 @@ const StyledCcBccToggle = styled.button`
   cursor: pointer;
   font-size: ${themeCssVariables.font.size.xs};
   position: absolute;
-  right: 0;
+  inset-inline-end: 0;
   top: 0;
 
   &:hover {

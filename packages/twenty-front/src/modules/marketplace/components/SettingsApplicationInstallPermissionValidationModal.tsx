@@ -35,7 +35,7 @@ const StyledFullscreenContainer = styled.div`
 `;
 
 const StyledLightButton = styled(LightButton)`
-  left: ${themeCssVariables.spacing[4]};
+  inset-inline-start: ${themeCssVariables.spacing[4]};
   position: absolute;
   top: ${themeCssVariables.spacing[4]};
 `;

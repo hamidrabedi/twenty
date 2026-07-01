@@ -48,12 +48,12 @@ const StyledContainer = styled.div`
     pointer-events: none;
   }
   .left-handle {
-    left: 0;
+    inset-inline-start: 0;
     top: 50%;
     transform: translateX(-50%) translateY(-50%);
   }
   .right-handle {
-    right: 0;
+    inset-inline-end: 0;
     top: 50%;
     transform: translateX(50%) translateY(-50%);
   }
@@ -63,7 +63,7 @@ const StyledContainer = styled.div`
 `;
 
 const StyledCloseButton = styled.div`
-  left: ${themeCssVariables.spacing[3]};
+  inset-inline-start: ${themeCssVariables.spacing[3]};
   position: absolute;
   top: ${themeCssVariables.spacing[3]};
   z-index: 5;

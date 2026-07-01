@@ -23,7 +23,7 @@ $base-transition-timing: 300ms;
 }
 
 .loader {
-  left: var(--t-spacing-2);
+  inset-inline-start: var(--t-spacing-2);
   opacity: 1;
   position: absolute;
   transition: opacity ($base-transition-timing * 0.5) ease;

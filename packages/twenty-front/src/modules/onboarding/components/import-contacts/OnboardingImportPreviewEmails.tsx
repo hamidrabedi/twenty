@@ -75,7 +75,7 @@ const StyledEventCard = styled.div<{ color: 'yellow' | 'blue' }>`
     color === 'yellow'
       ? themeCssVariables.color.yellow3
       : themeCssVariables.color.blue3};
-  border-left: 2px solid
+  border-inline-start: 2px solid
     ${({ color }) =>
       color === 'yellow'
         ? themeCssVariables.color.yellow8

@@ -8,7 +8,7 @@ const StyledButtonContainer = styled.div`
   border: 1px solid ${themeCssVariables.border.color.strong};
   @media (max-width: ${MOBILE_VIEWPORT}px) {
     position: relative;
-    right: 7px;
+    inset-inline-end: 7px;
   }
   border-radius: ${themeCssVariables.border.radius.sm};
   margin: ${themeCssVariables.spacing[1]};

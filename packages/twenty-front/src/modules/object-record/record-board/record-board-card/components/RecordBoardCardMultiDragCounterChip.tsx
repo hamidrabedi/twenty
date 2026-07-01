@@ -5,7 +5,7 @@ import { NotificationCounter } from 'twenty-ui/data-display';
 
 const StyledNotificationCounterContainer = styled.div`
   position: absolute;
-  right: -7px;
+  inset-inline-end: -7px;
   top: -7px;
   z-index: 1000;
 `;

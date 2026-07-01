@@ -4,7 +4,7 @@ import { styled } from '@linaria/react';
 import { NotificationCounter } from 'twenty-ui/data-display';
 
 const StyledNotificationCounterContainer = styled.div`
-  left: -7px;
+  inset-inline-start: -7px;
   position: absolute;
   top: -7px;
   z-index: 1000;

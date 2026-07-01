@@ -50,7 +50,7 @@ const StyledHoverCard = styled.div`
   border-radius: ${themeCssVariables.border.radius.md};
   bottom: calc(100% + 8px);
   box-shadow: ${themeCssVariables.boxShadow.strong};
-  left: 0;
+  inset-inline-start: 0;
   min-width: 280px;
   position: absolute;
   z-index: ${themeCssVariables.lastLayerZIndex};

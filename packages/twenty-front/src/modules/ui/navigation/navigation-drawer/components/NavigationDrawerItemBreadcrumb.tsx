@@ -9,8 +9,8 @@ export type NavigationDrawerItemBreadcrumbProps = {
 const StyledNavigationDrawerItemBreadcrumbContainer = styled.div`
   height: 28px;
 
-  margin-inline-start: 7.5px;
   margin-inline-end: ${themeCssVariables.spacing[2]};
+  margin-inline-start: 7.5px;
   width: 9px;
 
   @media (max-width: ${MOBILE_VIEWPORT}px) {

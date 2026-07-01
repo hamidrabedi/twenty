@@ -19,9 +19,9 @@ const StyledStepsContainer = styled.div`
 `;
 
 const StyledStepBase = styled.div`
-  left: 0;
+  inset-inline-start: 0;
   position: absolute;
-  right: 0;
+  inset-inline-end: 0;
   top: 0;
 `;
 

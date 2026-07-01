@@ -23,9 +23,9 @@ import { PermissionFlagType } from '~/generated-metadata/graphql';
 const StyledAdvancedToggleFixedContent = styled.div<{ isMobile: boolean }>`
   flex-shrink: 0;
   margin-top: auto;
-  padding-inline-start: ${({ isMobile }) =>
-    isMobile ? themeCssVariables.spacing[5] : '0'};
   padding-inline-end: ${({ isMobile }) =>
+    isMobile ? themeCssVariables.spacing[5] : '0'};
+  padding-inline-start: ${({ isMobile }) =>
     isMobile ? themeCssVariables.spacing[5] : '0'};
 `;
 
