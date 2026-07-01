@@ -19,8 +19,8 @@ const StyledCodeEditorContainer = styled.div`
 `;
 
 const StyledFullScreenButtonContainer = styled.div`
-  position: absolute;
   inset-inline-end: ${themeCssVariables.spacing[2]};
+  position: absolute;
   top: ${themeCssVariables.spacing[2]};
   z-index: 1;
 `;

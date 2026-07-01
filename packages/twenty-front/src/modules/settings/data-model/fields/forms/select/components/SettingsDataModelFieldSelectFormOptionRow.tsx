@@ -80,8 +80,8 @@ const StyledColorSampleContainer = styled.span`
   cursor: pointer;
   display: flex;
   margin-bottom: ${themeCssVariables.spacing[1]};
-  margin-inline-start: 14px;
   margin-inline-end: 14px;
+  margin-inline-start: 14px;
   margin-top: ${themeCssVariables.spacing[1]};
 `;
 

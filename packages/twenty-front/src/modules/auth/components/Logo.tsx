@@ -38,10 +38,10 @@ const StyledSecondaryLogoContainer = styled.div`
   bottom: calc(-1 * ${themeCssVariables.spacing[3]});
   display: flex;
   height: ${themeCssVariables.spacing[7]};
-  justify-content: center;
-
-  position: absolute;
   inset-inline-end: calc(-1 * ${themeCssVariables.spacing[3]});
+
+  justify-content: center;
+  position: absolute;
   width: ${themeCssVariables.spacing[7]};
 `;
 

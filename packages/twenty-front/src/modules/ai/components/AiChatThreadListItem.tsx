@@ -22,10 +22,10 @@ const StyledThreadItem = styled.div`
   cursor: pointer;
   display: flex;
   gap: ${themeCssVariables.spacing[2]};
+  inset-inline-end: 3px;
   margin-bottom: ${themeCssVariables.spacing[1]};
   padding: ${themeCssVariables.spacing[1]} 1px;
   position: relative;
-  inset-inline-end: 3px;
   transition: all 0.2s ease;
   width: calc(100% + 1px);
 

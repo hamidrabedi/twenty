@@ -29,8 +29,8 @@ const StyledBackDrop = styled.div`
   display: flex;
   flex-direction: column;
   height: 100%;
-  justify-content: center;
   inset-inline-start: 0;
+  justify-content: center;
   position: fixed;
   top: 0;
   width: 100%;

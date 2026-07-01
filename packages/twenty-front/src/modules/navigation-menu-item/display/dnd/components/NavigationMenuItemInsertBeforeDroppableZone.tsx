@@ -9,10 +9,10 @@ const INSERT_BEFORE_ZONE_HEIGHT_PX = 5;
 
 const StyledInsertBeforeZone = styled.div`
   height: ${INSERT_BEFORE_ZONE_HEIGHT_PX}px;
+  inset-inline-end: 0;
   inset-inline-start: 0;
   pointer-events: auto;
   position: absolute;
-  inset-inline-end: 0;
   top: -${INSERT_BEFORE_ZONE_HEIGHT_PX}px;
   z-index: 1;
 `;

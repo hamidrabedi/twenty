@@ -78,9 +78,9 @@ const StyledOperationOverlay = styled.div`
   bottom: -5px;
   display: flex;
   height: 14px;
+  inset-inline-end: -6px;
   justify-content: center;
   position: absolute;
-  inset-inline-end: -6px;
   width: 12px;
 `;
 

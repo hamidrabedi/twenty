@@ -4,8 +4,8 @@ import { Pill } from 'twenty-ui/data-display';
 import { themeCssVariables } from 'twenty-ui/theme-constants';
 
 const StyledPillContainer = styled.span`
-  position: absolute;
   inset-inline-end: calc(-1 * ${themeCssVariables.spacing[5]});
+  position: absolute;
   top: calc(-1 * ${themeCssVariables.spacing[2]});
 
   > span {

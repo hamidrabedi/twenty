@@ -39,8 +39,8 @@ const StyledChildrenWrapper = styled.span`
 const StyledEndComponent = styled.div`
   color: ${themeCssVariables.font.color.tertiary};
   display: inline-flex;
-  margin-inline-start: auto;
   margin-inline-end: 0;
+  margin-inline-start: auto;
 
   & > svg {
     height: ${themeCssVariables.icon.size.md}px;

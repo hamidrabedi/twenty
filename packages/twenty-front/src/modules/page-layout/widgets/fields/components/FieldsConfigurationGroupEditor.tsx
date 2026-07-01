@@ -62,8 +62,8 @@ const StyledMenuItemDraggableWrapper = styled.div`
 `;
 
 const StyledDropdownContainer = styled.div`
-  position: absolute;
   inset-inline-end: ${themeCssVariables.spacing[1]};
+  position: absolute;
   top: 50%;
   transform: translateY(-50%);
   z-index: 1;

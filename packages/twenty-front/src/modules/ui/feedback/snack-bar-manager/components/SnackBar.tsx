@@ -72,10 +72,10 @@ const StyledContainer = styled.div`
 
 const StyledProgressBarContainer = styled.div`
   bottom: 0;
+  inset-inline-end: 0;
   inset-inline-start: 0;
   pointer-events: none;
   position: absolute;
-  inset-inline-end: 0;
   top: 0;
 
   & > [role='progressbar'] {

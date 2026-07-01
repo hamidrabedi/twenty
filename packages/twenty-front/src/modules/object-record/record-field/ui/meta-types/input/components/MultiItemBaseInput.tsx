@@ -62,8 +62,8 @@ const StyledInputContainer = styled.div`
 `;
 
 const StyledRightContainer = styled.div`
-  position: absolute;
   inset-inline-end: ${themeCssVariables.spacing[2]};
+  position: absolute;
   top: 50%;
   transform: translateY(-50%);
 `;

@@ -67,8 +67,8 @@ const StyledFolderContent = styled.div`
   flex: 1;
   gap: ${themeCssVariables.spacing[2]};
   min-width: 0;
-  padding-inline-start: ${themeCssVariables.spacing[1]};
   padding-inline-end: ${themeCssVariables.spacing[1]};
+  padding-inline-start: ${themeCssVariables.spacing[1]};
 `;
 
 const StyledFolderInfo = styled.div`

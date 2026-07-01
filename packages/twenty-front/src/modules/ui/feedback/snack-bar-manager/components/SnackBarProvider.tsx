@@ -14,8 +14,8 @@ const StyledSnackBarContainer = styled.div`
   bottom: ${themeCssVariables.spacing[3]};
   display: flex;
   flex-direction: column;
-  position: fixed;
   inset-inline-end: ${themeCssVariables.spacing[3]};
+  position: fixed;
   z-index: ${RootStackingContextZIndices.SnackBar};
 
   @media (max-width: ${MOBILE_VIEWPORT}px) {

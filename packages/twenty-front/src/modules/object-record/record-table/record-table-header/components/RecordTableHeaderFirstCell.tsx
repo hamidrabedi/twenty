@@ -27,8 +27,8 @@ import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 const StyledPlusButtonWrapper = styled.div`
-  position: absolute;
   inset-inline-end: 0;
+  position: absolute;
   top: 0;
   z-index: ${TABLE_Z_INDEX.headerColumns.headerColumnsSticky};
 `;

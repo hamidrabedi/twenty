@@ -14,9 +14,9 @@ const StyledFullScreenOverlay = styled.div`
   display: flex;
   flex-direction: column;
   height: 100vh;
+  inset-inline-end: 0;
   inset-inline-start: 0;
   position: fixed;
-  inset-inline-end: 0;
   top: 0;
   width: 100%;
   z-index: ${RootStackingContextZIndices.RootModal};

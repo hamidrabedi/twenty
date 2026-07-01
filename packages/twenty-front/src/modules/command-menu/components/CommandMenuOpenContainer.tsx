@@ -32,10 +32,10 @@ const StyledCommandMenuBase = styled.div`
   flex-direction: column;
   font-family: ${themeCssVariables.font.family};
   height: 100%;
+  inset-inline-end: 0%;
   overflow: hidden;
   padding: 0;
   position: fixed;
-  inset-inline-end: 0%;
   top: 0%;
   z-index: ${RootStackingContextZIndices.SidePanel};
 `;

@@ -8,9 +8,9 @@ const StyledCloseButtonContainer = styled.div`
   aspect-ratio: 1;
   display: flex;
   height: 60px;
+  inset-inline-end: 0;
   justify-content: center;
   position: absolute;
-  inset-inline-end: 0;
   top: 0;
 `;
 

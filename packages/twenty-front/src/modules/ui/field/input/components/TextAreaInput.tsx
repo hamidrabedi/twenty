@@ -56,8 +56,8 @@ const StyledTextAreaContainer = styled.div`
 
 const StyledLightIconButtonContainer = styled.div`
   background: transparent;
-  position: absolute;
   inset-inline-end: 0;
+  position: absolute;
   top: 16px;
   transform: translateY(-50%);
 `;

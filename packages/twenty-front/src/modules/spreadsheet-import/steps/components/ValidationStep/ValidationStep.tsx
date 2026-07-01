@@ -46,8 +46,8 @@ const StyledToolbar = styled.div`
   box-shadow: ${themeCssVariables.boxShadow.strong};
   display: flex;
   flex-direction: row;
+  inset-inline-start: 50%;
   justify-content: space-between;
-  inset-inline-start:  50%;
   padding: ${themeCssVariables.spacing[3]};
   position: absolute;
   transform: translateX(-50%);

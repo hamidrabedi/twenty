@@ -19,9 +19,9 @@ const StyledCopyButtonContainer = styled.div`
   align-items: center;
   border-radius: ${themeCssVariables.border.radius.sm};
   display: flex;
+  inset-inline-end: ${themeCssVariables.spacing[2]};
   opacity: 0;
   position: absolute;
-  inset-inline-end: ${themeCssVariables.spacing[2]};
   top: ${themeCssVariables.spacing[2]};
   transition: opacity calc(${themeCssVariables.animation.duration.fast} * 1s)
     ease;

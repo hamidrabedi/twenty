@@ -31,12 +31,12 @@ const StyledIframe = styled.iframe<{ $isEditMode: boolean }>`
 const StyledLoadingContainer = styled.div`
   background: ${themeCssVariables.background.primary};
   bottom: 0;
+  inset-inline-end: 0;
   inset-inline-start: 0;
   padding-inline-start: ${themeCssVariables.spacing[2]};
   padding-top: ${themeCssVariables.spacing[2]};
   pointer-events: none;
   position: absolute;
-  inset-inline-end: 0;
   top: 0;
   z-index: 1;
 `;

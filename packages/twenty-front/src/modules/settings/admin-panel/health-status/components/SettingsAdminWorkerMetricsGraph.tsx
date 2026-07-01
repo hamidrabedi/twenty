@@ -34,8 +34,8 @@ const StyledNoDataMessage = styled.div`
 
 const StyledSettingsTableCardContainer = styled.div`
   > * {
-    padding-inline-start: ${themeCssVariables.spacing[2]};
     padding-inline-end: ${themeCssVariables.spacing[2]};
+    padding-inline-start: ${themeCssVariables.spacing[2]};
   }
 `;
 

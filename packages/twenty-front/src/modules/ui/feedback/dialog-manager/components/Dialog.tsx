@@ -18,8 +18,8 @@ const StyledDialogOverlayBase = styled.div`
   background: ${themeCssVariables.background.overlayPrimary};
   display: flex;
   height: 100dvh;
-  justify-content: center;
   inset-inline-start: 0;
+  justify-content: center;
   position: fixed;
   top: 0;
   width: 100vw;

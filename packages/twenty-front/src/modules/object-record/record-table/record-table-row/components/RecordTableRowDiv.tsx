@@ -29,9 +29,9 @@ const StyledTr = styled.div<{
         }
       }
       &:last-of-type {
+        border-inline-end: 1px solid ${themeCssVariables.border.color.medium};
         border-radius: 0 ${themeCssVariables.border.radius.sm}
           ${themeCssVariables.border.radius.sm} 0;
-        border-inline-end: 1px solid ${themeCssVariables.border.color.medium};
       }
     }
   }

@@ -1,7 +1,4 @@
-import {
-  type ThemeType,
-  themeCssVariables,
-} from 'twenty-ui/theme-constants';
+import { type ThemeType, themeCssVariables } from 'twenty-ui/theme-constants';
 
 export const getSidePanelAnimationVariants = (
   direction: ThemeType['direction'],
@@ -28,6 +25,3 @@ export const getSidePanelAnimationVariants = (
     top: 'auto',
   },
 });
-
-export const SIDE_PANEL_ANIMATION_VARIANTS =
-  getSidePanelAnimationVariants('ltr');

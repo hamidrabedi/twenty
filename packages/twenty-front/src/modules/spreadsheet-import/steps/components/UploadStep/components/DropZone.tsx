@@ -71,9 +71,9 @@ const StyledOverlay = styled.div`
   background: ${themeCssVariables.background.transparent.medium};
   border-radius: ${themeCssVariables.border.radius.sm};
   bottom: 0px;
+  inset-inline-end: 0px;
   inset-inline-start: 0px;
   position: absolute;
-  inset-inline-end: 0px;
   top: 0px;
 `;
 
@@ -90,7 +90,7 @@ const StyledFooterText = styled.span`
   color: ${themeCssVariables.font.color.tertiary};
   font-size: ${themeCssVariables.font.size.xs};
   font-weight: ${themeCssVariables.font.weight.regular};
-  inset-inline-start:  50%;
+  inset-inline-start: 50%;
   position: absolute;
   text-align: center;
   transform: translateX(-50%);

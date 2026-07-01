@@ -26,8 +26,8 @@ const StyledMainContainer = styled.div`
 
   justify-content: center;
   overflow: auto;
-  padding-inline-start: ${themeCssVariables.spacing[6]};
   padding-inline-end: ${themeCssVariables.spacing[6]};
+  padding-inline-start: ${themeCssVariables.spacing[6]};
   padding-top: ${themeCssVariables.spacing[6]};
 
   @media (max-width: ${MOBILE_VIEWPORT}px) {

@@ -15,7 +15,7 @@ const StyledBadge = styled.div`
   box-sizing: border-box;
   display: flex;
   gap: ${themeCssVariables.spacing[2]};
-  inset-inline-start:  50%;
+  inset-inline-start: 50%;
   padding: ${themeCssVariables.spacing[2]};
   position: absolute;
   top: 84px;

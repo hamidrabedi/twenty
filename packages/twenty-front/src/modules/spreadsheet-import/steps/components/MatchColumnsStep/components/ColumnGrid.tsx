@@ -45,14 +45,14 @@ const StyledGridCell = styled.div<PositionProps>`
   flex: 1;
   overflow-x: auto;
   padding-bottom: ${themeCssVariables.spacing[4]};
-  padding-inline-start: ${({ position }) =>
-    position === 'left'
-      ? themeCssVariables.spacing[4]
-      : themeCssVariables.spacing[2]};
   padding-inline-end: ${({ position }) =>
     position === 'left'
       ? themeCssVariables.spacing[2]
       : themeCssVariables.spacing[4]};
+  padding-inline-start: ${({ position }) =>
+    position === 'left'
+      ? themeCssVariables.spacing[4]
+      : themeCssVariables.spacing[2]};
   padding-top: ${({ position }) =>
     position === 'full-line'
       ? themeCssVariables.spacing[0]
@@ -70,8 +70,8 @@ const StyledGridHeader = styled.div<PositionProps>`
   flex: 1;
   font-size: ${themeCssVariables.font.size.xs};
   font-weight: ${themeCssVariables.font.weight.semiBold};
-  padding-inline-start: ${themeCssVariables.spacing[4]};
   padding-inline-end: ${themeCssVariables.spacing[4]};
+  padding-inline-start: ${themeCssVariables.spacing[4]};
 `;
 
 type ColumnGridProps = {

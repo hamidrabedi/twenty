@@ -65,9 +65,9 @@ const StyledContainer = styled.div`
     bottom: 0;
     content: '';
     height: 1px;
+    inset-inline-end: 0;
     inset-inline-start: 0;
     position: absolute;
-    inset-inline-end: 0;
   }
 `;
 

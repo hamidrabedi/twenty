@@ -62,8 +62,8 @@ const StyledStepLabel = styled.span<{ isInNextSteps: boolean }>`
 
 const StyledStepLineBase = styled.div`
   height: 2px;
-  margin-inline-start: ${themeCssVariables.spacing[2]};
   margin-inline-end: ${themeCssVariables.spacing[2]};
+  margin-inline-start: ${themeCssVariables.spacing[2]};
   overflow: hidden;
   width: 100%;
 `;

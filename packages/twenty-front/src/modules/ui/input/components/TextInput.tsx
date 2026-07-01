@@ -44,18 +44,18 @@ const StyledAdornmentContainer = styled.div<StyledAdornmentContainerProps>`
   align-items: center;
   background-color: ${themeCssVariables.background.transparent.light};
   border: 1px solid ${themeCssVariables.border.color.medium};
-  border-inline-start-style: ${({ position }) =>
-    position === 'right' ? 'none' : 'solid'};
-  border-start-start-radius: ${({ position }) =>
-    position === 'left' ? themeCssVariables.border.radius.sm : '0'};
-  border-end-start-radius: ${({ position }) =>
-    position === 'left' ? themeCssVariables.border.radius.sm : '0'};
-  border-start-end-radius: ${({ position }) =>
-    position === 'right' ? themeCssVariables.border.radius.sm : '0'};
   border-end-end-radius: ${({ position }) =>
     position === 'right' ? themeCssVariables.border.radius.sm : '0'};
+  border-end-start-radius: ${({ position }) =>
+    position === 'left' ? themeCssVariables.border.radius.sm : '0'};
   border-inline-end-style: ${({ position }) =>
     position === 'left' ? 'none' : 'solid'};
+  border-inline-start-style: ${({ position }) =>
+    position === 'right' ? 'none' : 'solid'};
+  border-start-end-radius: ${({ position }) =>
+    position === 'right' ? themeCssVariables.border.radius.sm : '0'};
+  border-start-start-radius: ${({ position }) =>
+    position === 'left' ? themeCssVariables.border.radius.sm : '0'};
   box-sizing: border-box;
   color: ${themeCssVariables.font.color.tertiary};
   display: flex;
@@ -105,14 +105,14 @@ const StyledInput = styled.input<
         ? themeCssVariables.border.color.danger
         : themeCssVariables.border.color.medium};
 
-  border-start-start-radius: ${({ leftAdornment }) =>
-    leftAdornment ? '0' : themeCssVariables.border.radius.sm};
+  border-end-end-radius: ${({ rightAdornment }) =>
+    rightAdornment ? '0' : themeCssVariables.border.radius.sm};
   border-end-start-radius: ${({ leftAdornment }) =>
     leftAdornment ? '0' : themeCssVariables.border.radius.sm};
   border-start-end-radius: ${({ rightAdornment }) =>
     rightAdornment ? '0' : themeCssVariables.border.radius.sm};
-  border-end-end-radius: ${({ rightAdornment }) =>
-    rightAdornment ? '0' : themeCssVariables.border.radius.sm};
+  border-start-start-radius: ${({ leftAdornment }) =>
+    leftAdornment ? '0' : themeCssVariables.border.radius.sm};
   box-sizing: border-box;
   color: ${themeCssVariables.font.color.primary};
   display: flex;
@@ -139,16 +139,16 @@ const StyledInput = styled.input<
       : sizeVariant === 'xs'
         ? `${themeCssVariables.spacing[2]} 0`
         : themeCssVariables.spacing[2]};
-  padding-inline-start: ${({ LeftIcon, autoGrow }) =>
-    autoGrow
-      ? themeCssVariables.spacing[1]
-      : LeftIcon
-        ? `calc(${themeCssVariables.spacing[3]} + 16px)`
-        : themeCssVariables.spacing[2]};
   padding-inline-end: ${({ RightIcon, autoGrow }) =>
     autoGrow
       ? themeCssVariables.spacing[1]
       : RightIcon
+        ? `calc(${themeCssVariables.spacing[3]} + 16px)`
+        : themeCssVariables.spacing[2]};
+  padding-inline-start: ${({ LeftIcon, autoGrow }) =>
+    autoGrow
+      ? themeCssVariables.spacing[1]
+      : LeftIcon
         ? `calc(${themeCssVariables.spacing[3]} + 16px)`
         : themeCssVariables.spacing[2]};
   text-overflow: ellipsis;
@@ -201,11 +201,11 @@ const StyledTrailingIconContainer = styled.div<
   align-items: center;
   bottom: 0;
   display: flex;
+  inset-inline-end: 0;
   justify-content: center;
   margin: auto 0;
   padding-inline-end: ${themeCssVariables.spacing[2]};
   position: absolute;
-  inset-inline-end: 0;
   top: 0;
 `;
 
